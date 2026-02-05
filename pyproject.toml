@@ -1,5 +1,5 @@
 [project]
-name = "nova-act-mcp-server"
+name = "iflow-mcp_madtank-nova-act-mcp-server"
 version = "3.2.2"  # Patch release: Fix execute_instruction threading issues and complete threading fix
 description = "An MCP server providing tools to control web browsers using the Amazon Nova Act SDK"
 authors = [
